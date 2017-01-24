@@ -3,9 +3,9 @@
 ##Debian 9 (perl-5.24, arm)
 
 ```bash
-dpkg -i logitechmediaserver_7.9.0~XXXXX_arm.deb
+dpkg -i logitechmediaserver_7.9.0~1484464959_arm.deb
 
-apt-get install libgd-dev rsync yasm
+apt-get install libgd-dev rsync yasm libmodule-install-perl
 
 cd slimserver-vendor/CPAN
 MAKEFLAGS=-j4 ./buildme.sh
