@@ -3,6 +3,8 @@
 ##Debian 9 (perl-5.24, arm)
 
 ```bash
+dpkg -i logitechmediaserver_7.9.0~XXXXX_arm.deb
+
 apt-get install libgd-dev rsync yasm
 
 cd slimserver-vendor/CPAN
